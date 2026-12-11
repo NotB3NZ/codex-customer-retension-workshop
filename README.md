@@ -1,3 +1,5 @@
+# INVESTIGATING OLIST ECOMMERCE DATA
+
 **How often do Olist shoppers buy again within 90 days of their first observed purchase, and how does that rate differ between shoppers with on-time and late first deliveries?**
 
 In this three-hour retention workshop for junior data analysts, you’ll audit the orders and customers tables, check their join, calculate a repeat-purchase baseline, compare shoppers by first-purchase month, and compare repeat rates by first-delivery timing. [Retention notebook](retention_analysis.ipynb)
